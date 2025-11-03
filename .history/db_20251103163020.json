@@ -1,0 +1,110 @@
+{
+  "expanses": [
+    {
+      "id": "1",
+      "title": "title1",
+      "category": "xyz",
+      "amount": "5000",
+      "date": "03/11/2025"
+    },
+    {
+      "id": "2",
+      "title": "title2",
+      "category": "abc",
+      "amount": "1000",
+      "date": "02/11/2025"
+    },
+    {
+      "id": "6f34",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "a39b",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "e2ec",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "e2ec",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "5544",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "d67f"
+    },
+    {
+      "id": "d67f"
+    },
+    {
+      "id": "980d",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "980d",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "980d",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "980d",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "980d",
+      "title": "",
+      "amount": "",
+      "category": "",
+      "date": ""
+    },
+    {
+      "id": "5e98"
+    },
+    {
+      "id": "433b"
+    },
+    {
+      "id": "796b"
+    },
+    {
+      "id": "b6bd",
+      "name": "Dangar Bhavik ",
+      "amount": "2000",
+      "category": "demo1",
+      "date": "2112025"
+    }
+  ]
+}

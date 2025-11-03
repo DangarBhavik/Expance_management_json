@@ -1,0 +1,15 @@
+{
+    "expanses":[
+        {
+            "id":"1",
+            "title":"title1",
+            "amount":"5000",
+            "date": "03/11/2025"
+        },{
+            "id":"2",
+            "title":"title2",
+            "amount":"1000",
+            "date": "02/11/2025"
+        }
+    ]
+}
