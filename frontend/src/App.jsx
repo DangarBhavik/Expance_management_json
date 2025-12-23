@@ -6,10 +6,10 @@ import {BrowserRouter , Routes , Route} from "react-router-dom"
 import Home from './components/Home'
 import Edit from './components/Edit'
 import Create from './components/Create'
-
+import './index.css'
 
 function App() {
-  // const [count, setCount] = useState(0)
+  
 
   return (
     <BrowserRouter>
@@ -20,6 +20,7 @@ function App() {
 
     </Routes>
     </BrowserRouter>
+    
     
   )
 }

@@ -1,11 +1,18 @@
 {
   "expanses": [
     {
-      "id": "cff2",
-      "title": "Dangar Bhavik ",
-      "amount": "456",
-      "category": "demo1",
-      "date": "2/11/2025"
+      "id": "55b9",
+      "title": "sdasd",
+      "amount": "400",
+      "category": "food",
+      "date": "2025-12-03"
+    },
+    {
+      "id": "3d3c",
+      "title": "new ",
+      "amount": "50",
+      "category": "food",
+      "date": "2025-12-23"
     }
   ]
 }
